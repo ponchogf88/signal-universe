@@ -1,0 +1,9 @@
+# SIGNAL UNIVERSE — static CV on Cloudflare Workers Assets
+name = "signal-universe"
+compatibility_date = "2026-07-10"
+
+[assets]
+directory = "."
+not_found_handling = "single-page-application"
+# Don't upload local tooling / secrets
+run_worker_first = false

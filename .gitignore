@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Cloudflare / wrangler local state
+.wrangler/
+node_modules/
+
+# Screen recordings (not used by the live site)
+assets/orbs/*.mov
+assets/orbs/**/*.mov
+
+# Unused / local preview junk
+assets/orbs/Gemini*
+assets/orbs/FONDO*
+assets/orbs/Captura*
+assets/orbs/_preview/
+assets/orbs/disc/
+assets/orbs/filled/_preview/
+
+# Zip archives
+*.zip

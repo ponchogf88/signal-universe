@@ -1,0 +1,15 @@
+{
+  "company": "NVIDIA Corporation",
+  "role": "Senior AI Workflow Engineer",
+  "url": "https://jobs.nvidia.com/careers/job/893383061020",
+  "logo": "assets/logos/nvidia_official.svg",
+  "greeting": "Dear NVIDIA Hiring Team,",
+  "paragraphs": [
+    "I am applying for the Senior AI Workflow Engineer role at NVIDIA. I design and ship AI workflows, automation architectures, and agentic systems that turn manual multi-step work into measurable pipelines — multi-model agent loops, orchestration layers, and production-minded delivery.",
+    "My experience as a director in law firms built a deep understanding of legal, administrative, commercial, IT, and cybersecurity processes. That process fluency is a domain advantage when automating regulated or high-stakes workflows; the core of my work is engineering agents, automation factories, and product systems (including mobile/SaaS stacks) that teams can actually run.",
+    "I would welcome the chance to walk through live demos of systems I have shipped — agent pipelines, content/ops factories, and productized automation — and discuss how I can contribute to NVIDIA’s AI workflow and tooling efforts."
+  ],
+  "closing": "Best regards,",
+  "signoff": "Jesús Alfonso Gutiérrez Flores",
+  "contactLine": "Monterrey, MX"
+}

@@ -1,0 +1,15 @@
+{
+  "company": "NVIDIA",
+  "role": "Senior AI Workflow Engineer",
+  "url": "https://jobs.nvidia.com/example",
+  "greeting": "Dear NVIDIA Hiring Team,",
+  "paragraphs": [
+    "I am applying for the Senior AI Workflow Engineer role. I design and ship agentic automation systems that connect LLMs to real product and ops workflows.",
+    "I have built multi-stage pipelines in Python, Make.com content factories, and multi-model draft-review agents used for both product and commercial delivery.",
+    "My legal-process background is a domain edge for regulated workflows, not my primary pitch — I compete on shipped systems, orchestration, and automation ROI.",
+    "I would be glad to walk through demos of WhatsOrb, LegalClaro, and the AI Opportunity Engine pipeline."
+  ],
+  "closing": "Best regards,",
+  "signoff": "Jesús Alfonso Gutiérrez Flores",
+  "contactLine": "Monterrey / Remote · jesus.alfonso@gutierrezconsultores.net · wa.me/8140050088"
+}

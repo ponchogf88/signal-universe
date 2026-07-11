@@ -1,0 +1,33 @@
+# Local / tooling — not needed on Workers
+**/*.md
+wrangler.toml
+.DS_Store
+**/.DS_Store
+.git/**
+.assetsignore
+
+# Unused high-res sources (not referenced by index.html)
+assets/orbs/Gemini*
+assets/orbs/FONDO*
+assets/orbs/space_wallpaper.png
+assets/orbs/orb_scene*
+assets/orbs/orb_crystal*
+assets/orbs/orb_solo*
+assets/orbs/ORB*
+assets/orbs/sol_4k*
+assets/orbs/Captura*
+assets/orbs/_preview/**
+assets/orbs/disc/disc_*
+assets/orbs/disc/hq_*
+assets/orbs/filled/_preview/**
+assets/orbs/filled/planet_*
+assets/profile_cutout.png
+assets/profile_cutout_preview.png
+assets/profile.png
+assets/profile_cv.png
+assets/iphone_voice.png
+assets/base44.png
+
+# Prefer optimized .jpg textures when both exist
+assets/orbs/disc/planet_*.png
+assets/orbs/disc/moon_*.png
